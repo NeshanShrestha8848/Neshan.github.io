@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Neshan Shrestha | Graphics and Multimedia Designer</title>
+  <meta name="description" content="Portfolio of Neshan Shrestha, a graphics and multimedia designer and web developer in Kathmandu, Nepal. Social media design, brochures, packaging, video editing and websites.">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#0a0a0a">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Neshan Shrestha | Graphics and Multimedia Designer">
+  <meta property="og:description" content="Graphic design, video editing and web development from Kathmandu, Nepal.">
+  <meta property="og:image" content="images/hero/neshan.webp">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230a0a0a'/%3E%3Cpath d='M17 47V17l30 30V17' fill='none' stroke='%238bdc1f' stroke-width='6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+  <link rel="preload" as="image" href="images/hero/neshan.webp" type="image/webp">
+  <link rel="stylesheet" href="css/style.css">
+  <script>document.documentElement.classList.add('js');</script>
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"Person","name":"Neshan Shrestha","jobTitle":"Graphics and multimedia designer","email":"mailto:neshanshrestha5@gmail.com","telephone":"+9779845059549","address":{"@type":"PostalAddress","addressLocality":"Kathmandu","addressCountry":"NP"},"sameAs":["https://github.com/NeshanShrestha8848"],"knowsAbout":["Graphic design","Video editing","Social media design","Packaging design","Web development"]}
+  </script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <div class="progress" id="progress" aria-hidden="true"></div>
+
+  <header class="nav" id="nav">
+    <a class="logo" href="#top">Neshan <span>Shrestha</span></a>
+    <button class="menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="menu" aria-label="Open menu"><span></span><span></span><span></span></button>
+    <nav id="menu" aria-label="Main">
+      <a href="#work">Work</a>
+      <a href="#about">About</a>
+      <a href="#services">Services</a>
+      <a href="#experience">Experience</a>
+      <a href="#projects">Websites</a>
+      <a class="nav-cta" href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <span id="top"></span>
+    <section class="hero">
+      <div class="glow" aria-hidden="true"></div>
+      <div class="wrap hero-grid">
+        <div class="hero-text">
+          <p class="badge a1"><i aria-hidden="true"></i> Open to work, based in Kathmandu</p>
+          <h1 class="name" aria-label="Neshan Shrestha">
+            <span class="mask"><span class="a2">Neshan</span></span>
+            <span class="mask"><span class="a3">Shrestha</span></span>
+          </h1>
+          <p class="role a4">Graphics and multimedia designer</p>
+          <p class="lead a4">I design social media, print and packaging for brands in Nepal, edit their videos and build their websites.</p>
+          <div class="actions a5">
+            <a class="btn btn-lime" href="#work">See my work</a>
+            <a class="btn btn-line" href="assets/Neshan-Shrestha-CV.pdf" download>Download CV</a>
+          </div>
+          <ul class="stats a6" id="heroStats"></ul>
+        </div>
+        <div class="hero-photo" id="heroPhoto">
+          <div class="frame"><img src="images/hero/neshan.webp" width="415" height="560" alt="Neshan Shrestha reading a book"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="work">
+      <div class="wrap">
+        <p class="eyebrow rv" data-n="01">Selected work</p>
+        <h2 class="rv">Work that ships</h2>
+        <p class="sub rv">Social media, print, packaging, logos and 3D. Pick a client to filter, tap any piece to see it full size.</p>
+      </div>
+      <div class="tabs-bar" id="tabsBar">
+        <div class="wrap"><nav class="tabs" id="tabs" aria-label="Filter projects by company"></nav></div>
+      </div>
+      <div class="wrap" id="clients"></div>
+    </section>
+
+    <section class="section alt" id="about">
+      <div class="wrap about">
+        <div class="about-text">
+          <p class="eyebrow rv" data-n="02">About me</p>
+          <h2 class="rv">Designer who can also code</h2>
+          <div id="aboutText"></div>
+          <div class="actions rv">
+            <a class="btn btn-lime" href="assets/Neshan-Shrestha-CV.pdf" download>Download CV</a>
+            <a class="btn btn-line" href="#contact">Hire me</a>
+          </div>
+        </div>
+        <aside class="about-card rv" aria-label="Quick facts">
+          <div class="about-photo"><img id="aboutImg" src="images/hero/neshan-mountain.webp" width="900" height="1200" alt="Neshan Shrestha on a hilltop above Kathmandu" loading="lazy" decoding="async"></div>
+          <dl id="aboutFacts"></dl>
+        </aside>
+      </div>
+      <div class="wrap skills-wrap">
+        <h3 class="mini rv">Skills and tools</h3>
+        <div class="skills" id="skillList"></div>
+      </div>
+    </section>
+
+    <section class="section" id="services">
+      <div class="wrap">
+        <p class="eyebrow rv" data-n="03">What I do</p>
+        <h2 class="rv">Services</h2>
+        <div class="cards" id="serviceList"></div>
+      </div>
+    </section>
+
+
+    <section class="section alt" id="experience">
+      <div class="wrap two">
+        <div>
+          <p class="eyebrow rv" data-n="04">Career</p>
+          <h2 class="rv">Experience</h2>
+          <div class="job rv">
+            <h3 id="expRole"></h3>
+            <p class="meta" id="expMeta"></p>
+            <p id="expText"></p>
+            <ul class="facts" id="expFacts"></ul>
+            <div class="chips" id="expTools"></div>
+            <button class="btn btn-line" id="letterBtn" type="button">View experience letter</button>
+          </div>
+        </div>
+        <div>
+          <p class="eyebrow rv">Education</p>
+          <h2 class="rv">Learning</h2>
+          <ul class="edu rv">
+            <li><strong>BCA</strong><span>Kathmandu Business Campus, in progress</span></li>
+            <li><strong>+2 Computer Science</strong><span>Herald International College, 2020 to 2021, GPA 3.40</span></li>
+          </ul>
+          <div class="certs rv" id="certs"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="projects">
+      <div class="wrap">
+        <p class="eyebrow rv" data-n="05">Development</p>
+        <h2 class="rv">Websites I built</h2>
+        <p class="sub rv">Front end, back end and database, all written by me.</p>
+        <div class="projects" id="projList"></div>
+      </div>
+    </section>
+
+    <section class="section contact alt" id="contact">
+      <div class="wrap contact-grid">
+        <div>
+          <p class="eyebrow rv" data-n="06">Contact</p>
+          <h2 class="big rv">Have a brand to design or a site to build?</h2>
+          <a class="mail rv" href="mailto:neshanshrestha5@gmail.com">neshanshrestha5@gmail.com</a>
+          <div class="info rv">
+            <p><span>Phone</span><a href="tel:+9779845059549">+977 9845059549</a></p>
+            <p><span>WhatsApp</span><a href="https://wa.me/9779845059549" target="_blank" rel="noopener">Message me</a></p>
+            <p><span>Based in</span>Balaju, Kathmandu, Nepal</p>
+            <p><span>Code</span><a href="https://github.com/NeshanShrestha8848" target="_blank" rel="noopener">github.com/NeshanShrestha8848</a></p>
+            <p><span>Social</span><a href="https://www.linkedin.com/feed/" target="_blank" rel="noopener" aria-label="Visit Neshan Shrestha on LinkedIn">LinkedIn</a></p>
+          </div>
+        </div>
+        <form class="form rv" id="contactForm" novalidate>
+          <h3>Send a message</h3>
+          <label>Your name<input name="name" type="text" autocomplete="name" required></label>
+          <label>Your email<input name="email" type="email" autocomplete="email" required></label>
+          <label>What do you need?<textarea name="message" rows="5" required></textarea></label>
+          <button class="btn btn-lime" type="submit">Send message</button>
+          <p class="form-note" id="formNote" role="status" aria-live="polite">This opens your email app with the message filled in.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap">
+      <p>&copy; 2026 Neshan Shrestha. Designed and built by me.</p>
+      <a class="foot-cv" href="assets/Neshan-Shrestha-CV.pdf" download>Download CV</a>
+    </div>
+  </footer>
+
+  <a class="to-top" id="toTop" href="#top" aria-label="Back to top"></a>
+
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Image viewer" hidden>
+    <button class="lb-close" id="lbClose" type="button">Close</button>
+    <button class="lb-nav lb-prev" id="lbPrev" type="button" aria-label="Previous image"></button>
+    <button class="lb-nav lb-next" id="lbNext" type="button" aria-label="Next image"></button>
+    <figure><img id="lbImg" alt=""><figcaption id="lbCap"></figcaption></figure>
+  </div>
+
+  <script src="js/data.js" defer></script>
+  <script src="js/main.js" defer></script>
+</body>
+</html>
